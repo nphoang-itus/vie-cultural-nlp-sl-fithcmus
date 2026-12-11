@@ -18,13 +18,17 @@ The original data still comes from the `Dangindev/viet-cultural-vqa` dataset, bu
 
 ## Tech Stack
 
-<div align="center">
-
-|![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) | ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
-|:---:|:---:|:---:|:---:|
-| ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) | ![ChromaDB](https://img.shields.io/badge/ChromaDB-003B57?style=for-the-badge) | ![SBERT](https://img.shields.io/badge/Sentence%20Transformers-003B57?style=for-the-badge) | ![Qwen](https://img.shields.io/badge/Qwen%202.5%20LoRA-FF6B00?style=for-the-badge) |
-
-</div>
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white">
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
+  <br>
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white">
+  <img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-003B57?style=for-the-badge">
+  <img alt="Sentence Transformers" src="https://img.shields.io/badge/Sentence%20Transformers-284862?style=for-the-badge">
+  <img alt="Qwen 2.5 + LoRA" src="https://img.shields.io/badge/Qwen%202.5%20%2B%20LoRA-6554C0?style=for-the-badge">
+</p>
 
 ## Objective
 
